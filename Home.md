@@ -6,7 +6,7 @@
 
 ## Pages
 
-- [Requirements](https://google.com)
+- [Requirements](https://github.com/CDAGaming/APIHub/wiki/Requirements)
 - [How to Install](https://google.com)
 - [How to Build](https://google.com)
 - [F&Q](https://google.com)
