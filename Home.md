@@ -8,6 +8,6 @@
 
 - [Requirements](https://github.com/CDAGaming/APIHub/wiki/Requirements)
 - [How to Install](https://github.com/CDAGaming/APIHub/wiki/How-to-Install)
-- [How to Build](https://google.com)
-- [F&Q & Common Issues](https://google.com)
-- [Changes](https://google.com)
+- [How to Build](https://github.com/CDAGaming/APIHub/wiki/How-to-Build)
+- [F&Q & Common Issues](https://github.com/CDAGaming/APIHub/wiki/F&Q-&-Common-Issues)
+- [Changes](https://github.com/CDAGaming/APIHub/wiki/Changes)
