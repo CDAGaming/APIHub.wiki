@@ -5,7 +5,7 @@
 ## B.) Downloading & Installing App
 - Whilst On the Releases Page, you'd only have to Get Setup.exe(Single User) or Setup.msi(Multiple Users), or if you prefer the .zip for instant startup.
 
-1. Head over to the <a href="https://github.com/CDAGaming/APIHub/releases/latest">Latest Releases</a> to get either the latest release or pre-release package.
+1. Head over to the Latest <a href="https://github.com/CDAGaming/APIHub/releases/latest">Releases</a> or <a href="http://www.mediafire.com/file/44hasgsy3usjlaq/APIHub_120_Build0314.rar">Pre-Release</a> to get either the latest release or pre-release package.
 2. After the Package (.zip,.exe, or .msi depending on choice) Downloads, You just have to Click it to Open it:
 - Using .exe or .msi, The App will Auto Start after it completes instalation
 - Using .zip, All you have to do is Extract it and Launch APIHub.exe
