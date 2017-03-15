@@ -6,8 +6,8 @@
 
 ## Pages
 
+- [Changes](https://github.com/CDAGaming/APIHub/wiki/Changes)
 - [Requirements](https://github.com/CDAGaming/APIHub/wiki/Requirements)
+- [F&Q & Common Issues](https://github.com/CDAGaming/APIHub/wiki/F&Q-&-Common-Issues)
 - [How to Install](https://github.com/CDAGaming/APIHub/wiki/How-to-Install)
 - [How to Build](https://github.com/CDAGaming/APIHub/wiki/How-to-Build)
-- [F&Q & Common Issues](https://github.com/CDAGaming/APIHub/wiki/F&Q-&-Common-Issues)
-- [Changes](https://github.com/CDAGaming/APIHub/wiki/Changes)
